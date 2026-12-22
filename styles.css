@@ -1,0 +1,182 @@
+
+/* CONFIGURACION GENERAL */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+  color: #222222;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+  background-color: #000000;
+  min-height: 120px;
+  padding: 15px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #333333;
+}
+
+.logo-lateral {
+  width: 85px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-lateral img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.logotipo-central {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.logotipo-central img {
+  max-width: 240px;
+  max-height: 85px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* CONTENIDO */
+
+.contenido {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 25px;
+}
+
+/* PANTALLA DE INGRESO */
+
+.pantalla-login {
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-contenido {
+  width: 100%;
+  max-width: 470px;
+  background-color: #ffffff;
+  padding: 50px 40px;
+  border: 1px solid #e1e1e1;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.login-contenido h1 {
+  font-size: 28px;
+  margin-bottom: 12px;
+  color: #222222;
+}
+
+.login-descripcion {
+  font-size: 15px;
+  color: #777777;
+}
+
+.login-separador {
+  width: 55px;
+  height: 2px;
+  background-color: #b99a55;
+  margin: 28px auto;
+}
+
+.login-instruccion {
+  font-size: 14px;
+  color: #555555;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+/* BOTON GOOGLE */
+
+.boton-google {
+  width: 100%;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 7px;
+  color: #333333;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+.google-icon {
+  font-size: 21px;
+  font-weight: bold;
+  color: #4285F4;
+}
+
+.login-aviso {
+  margin-top: 25px;
+  font-size: 12px;
+  color: #888888;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 600px) {
+
+  .encabezado {
+    min-height: 85px;
+    padding: 10px 15px;
+  }
+
+  .logo-lateral {
+    width: 50px;
+    height: 55px;
+  }
+
+  .logotipo-central {
+    padding: 0 8px;
+  }
+
+  .logotipo-central img {
+    max-width: 170px;
+    max-height: 65px;
+  }
+
+  .contenido {
+    margin: 25px auto;
+    padding: 0 15px;
+  }
+
+  .pantalla-login {
+    min-height: 420px;
+  }
+
+  .login-contenido {
+    padding: 35px 22px;
+  }
+
+  .login-contenido h1 {
+    font-size: 23px;
+  }
+
+}
